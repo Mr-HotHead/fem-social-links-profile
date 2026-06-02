@@ -1,0 +1,81 @@
+:root {
+    --side-color: hsl(75, 94%, 57%);
+    --grey700: hsl(0, 0%, 20%);
+    --grey800: hsl(0, 0%, 12%);
+    --grey900: hsl(0, 0%, 8%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--grey900);
+    font-size: 1rem;
+}
+
+.container {
+    width: 80%;
+    max-width: 350px;
+    min-width: 200px;
+    background-color: var(--grey800);
+    margin: auto;
+    font-family: "Inter", sans-serif;
+    font-size: .875em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+    color: white;
+}
+
+.button, .container {
+    border-radius: 10px;
+}
+
+/* TYPOGRAPHY */
+
+.name {
+    font-size: 1.75em;
+    margin-bottom: 0;
+}
+
+.address {
+    color: var(--side-color)
+}
+
+.job-title {
+    font-weight: lighter;
+    margin-bottom: 1.5em;
+}
+
+.container a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.button {
+    display: inline-block;
+    background-color: var(--grey700);
+    width: 100%;
+    text-align: center;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+.button:hover, .button:focus {
+    background-color: var(--side-color);
+    color: var(--grey900);
+}
+
+/* AVATAR */
+
+.avatar {
+    width: 30%;
+    border-radius: 50%;
+}
